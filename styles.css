@@ -27,3 +27,30 @@
 .footer-grid,.footer-notes,footer{background:#0f1011}
 .footer-notes{border-color:var(--line)}
 .copyright{background:#0b0d0e}
+
+/* Increase the site's typography while preserving its visual hierarchy. */
+body{font-size:20.8px}
+.brand-mark{font-size:16.9px}.brand strong{font-size:20.8px}.brand small{font-size:14.3px}
+.site-nav{font-size:16.9px}.button{font-size:18.2px}.button-small{font-size:15.6px}
+.eyebrow{font-size:15.6px}.hero h1{font-size:clamp(54.6px,6.5vw,83.2px)}.hero-text{font-size:22.1px}
+.check-list{font-size:18.2px}.check-list li:before{font-size:14.3px}.text-link{font-size:18.2px}
+.visual-icon{font-size:31.2px}.visual-card-main strong{font-size:32.5px}.visual-card-float strong{font-size:36.4px}.visual-card-float span{font-size:15.6px}
+.stats strong{font-size:37.7px}.stats span{font-size:15.6px}
+.section-heading h2,.about h2{font-size:clamp(41.6px,5.2vw,59.8px)}.section-heading>p:last-child{font-size:20.8px}
+.card-icon{font-size:31.2px}.info-card h3{font-size:27.3px}.info-card p,.quote-card p{font-size:18.2px}.service-card .tag{font-size:13px}
+.step-number{font-size:16.9px}.process-step h3{font-size:26px}.process-step p{font-size:18.2px}
+.person>span{font-size:15.6px}.person strong{font-size:16.9px}.person small{font-size:14.3px}.quote-card>p{font-size:18.2px}
+.about>p,.about-grid>div:first-child>p{font-size:19.5px}.values strong{font-size:22.1px}.values span{font-size:15.6px}
+.numbers-panel h3{font-size:32.5px}.numbers strong{font-size:39px}.numbers span{font-size:14.3px}.numbers-panel blockquote{font-size:16.9px}
+.faq-list summary{font-size:19.5px}.faq-list summary:after{font-size:28.6px}.faq-list details p{font-size:18.2px}
+.contact-box h3{font-size:28.6px}.contact-row strong,.contact-row small{font-size:16.9px}
+.cta h2{font-size:clamp(42.9px,5.2vw,62.4px)}.footer-brand p{font-size:16.9px}.footer-grid h3{font-size:23.4px}.footer-grid a,.footer-grid span{font-size:16.9px}.footer-notes strong{font-size:16.9px}.footer-notes p{font-size:15.6px}.copyright{font-size:14.3px}.whatsapp-float{font-size:31.2px}.whatsapp-float span{font-size:15.6px}
+
+@media(max-width:700px){
+  .hero h1{font-size:55.9px}
+  .hero-text{font-size:19.5px}
+  .visual-card-main strong{font-size:27.3px}
+  .stats strong{font-size:29.9px}
+  .stats span{font-size:13px}
+  .section-heading h2,.about h2{font-size:44.2px}
+}
